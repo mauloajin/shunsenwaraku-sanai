@@ -1,8 +1,9 @@
+import "./google-name.css";
 import './globals.css';
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://shunsenwaraku-sanai.vercel.app';
 
-export const metadata = {
+const originalMetadata = {
   metadataBase: new URL(siteUrl),
   title: '旬鮮和楽 さな井｜難波・心斎橋の和食・割烹',
   description: '旬鮮和楽 さな井｜難波・心斎橋の和食・割烹（しゅんせんわらく さない）は大阪・東心斎橋の日本料理店。旬の近畿食材を用いた会席料理、営業時間、予約、アクセスをご案内します。',
@@ -20,3 +21,5 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return <html lang="ja"><body>{children}</body></html>;
 }
+
+export const metadata = {...originalMetadata, title:"旬鮮和楽 さな井｜難波・心斎橋の和食・割烹", openGraph:{...originalMetadata.openGraph,title:"旬鮮和楽 さな井｜難波・心斎橋の和食・割烹"},twitter:{...originalMetadata.twitter,title:"旬鮮和楽 さな井｜難波・心斎橋の和食・割烹"}};

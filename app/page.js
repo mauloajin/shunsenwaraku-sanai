@@ -10,7 +10,7 @@ const links = {
 const officialName = '旬鮮和楽 さな井｜難波・心斎橋の和食・割烹';
 
 const facts = [
-  ['店名', `${officialName}（しゅんせんわらく さない）`],
+  ['店名', "旬鮮和楽 さな井｜難波・心斎橋の和食・割烹"],
   ['業態', '日本料理・割烹・会席料理'],
   ['住所', '〒542-0083 大阪府大阪市中央区東心斎橋2-2-11 日宝セブンセンタービル1F'],
   ['電話番号', '06-6214-0371'],
@@ -40,7 +40,7 @@ const areasJp = ['東心斎橋','日本橋','近鉄日本橋','長堀橋','な�
 const intentsJp = ['日本料理','割烹','会席料理','懐石料理','和食','ディナー','おまかせ会席','旬の料理','季節料理','日本酒','和牛料理','魚料理','予約','WEB予約'];
 const jpKeywords = [
   officialName,
-  '旬鮮和楽 さな井','旬鮮和楽さな井','旬鮮和樂 さな井','しゅんせんわらく さない','さな井 大阪','さな井 東心斎橋','さな井 日本橋','さな井 長堀橋','Shunsenwaraku Sanai','旬鮮和楽 さな井 予約','旬鮮和楽 さな井 電話','旬鮮和楽 さな井 営業時間','旬鮮和楽 さな井 定休日','旬鮮和楽 さな井 住所','旬鮮和楽 さな井 アクセス','旬鮮和楽 さな井 メニュー','旬鮮和楽 さな井 会席','旬鮮和楽 さな井 コース','旬鮮和楽 さな井 Instagram','旬鮮和楽 さな井 Googleマップ',
+  '旬鮮和楽 さな井',"旬鮮和楽 さな井｜難波・心斎橋の和食・割烹",'旬鮮和樂 さな井','しゅんせんわらく さない','さな井 大阪','さな井 東心斎橋','さな井 日本橋','さな井 長堀橋','Shunsenwaraku Sanai','旬鮮和楽 さな井 予約','旬鮮和楽 さな井 電話','旬鮮和楽 さな井 営業時間','旬鮮和楽 さな井 定休日','旬鮮和楽 さな井 住所','旬鮮和楽 さな井 アクセス','旬鮮和楽 さな井 メニュー','旬鮮和楽 さな井 会席','旬鮮和楽 さな井 コース','旬鮮和楽 さな井 Instagram','旬鮮和楽 さな井 Googleマップ',
   ...areasJp.flatMap(area => intentsJp.map(intent => `${area} ${intent}`))
 ].slice(0, 220);
 
@@ -54,7 +54,7 @@ const enKeywords = [
 const restaurantLd = {
   '@context': 'https://schema.org', '@type': 'Restaurant',
   '@id': 'https://shunsenwaraku-sanai.vercel.app/#restaurant',
-  name: officialName, alternateName: ['旬鮮和楽 さな井','しゅんせんわらく さない','Shunsenwaraku Sanai'],
+  name: "旬鮮和楽 さな井｜難波・心斎橋の和食・割烹", alternateName: ['旬鮮和楽 さな井','しゅんせんわらく さない','Shunsenwaraku Sanai'],
   description: '大阪市中央区東心斎橋で、旬の近畿食材を生かした日本料理を会席スタイルで提供する割烹。',
   url: 'https://shunsenwaraku-sanai.vercel.app/', telephone: '06-6214-0371', priceRange: '¥¥¥',
   servesCuisine: ['日本料理','割烹','会席料理','Japanese','Kaiseki'],
@@ -74,10 +74,10 @@ export default function Home() {
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(restaurantLd) }} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
-    <header className="nav"><a className="logo" href="#top"><span>旬鮮和楽</span>さな井</a><nav><a href="#story">さな井の料理</a><a href="#course">会席</a><a href="#info">店舗情報</a><a href="#access">アクセス</a><a href="#faq">FAQ</a><a href="#english">English</a></nav><External className="navReserve" href={links.reserve}>ご予約</External></header>
+    <header className="nav"><a className="logo google-store-brand" href="#top">{"旬鮮和楽 さな井｜難波・心斎橋の和食・割烹"}</a><nav><a href="#story">さな井の料理</a><a href="#course">会席</a><a href="#info">店舗情報</a><a href="#access">アクセス</a><a href="#faq">FAQ</a><a href="#english">English</a></nav><External className="navReserve" href={links.reserve}>ご予約</External></header>
     <main id="top">
-      <section className="hero refreshHero"><img className="refreshHeroPhoto" src="/images/refresh-hero.jpg" alt="旬鮮和楽さな井の店舗写真" width="1566" height="1044" fetchPriority="high" /><div className="heroMark" aria-hidden="true">旬</div><div className="heroCopy"><p className="kicker">JAPANESE CUISINE · HIGASHI-SHINSAIBASHI</p><h1><small>旬鮮和楽</small>さな井<small>SHUNSENWARAKU SANAI</small></h1><p className="roman">SHUNSENWARAKU SANAI</p><div className="heroLine"/><h2>旬にして鮮なり。<br/>和みありて、楽生まれ。</h2><p>大阪・東心斎橋。近畿圏の旬の食材と、四季の文化を映す会席料理を味わう日本料理・割烹です。</p><div className="actions"><External className="button gold" href={links.reserve}>WEB予約</External><a className="button outline" href="tel:0662140371">06-6214-0371</a></div></div><aside className="heroInfo"><span>営業時間</span><strong>18:00–22:00</strong><span>定休日</span><strong>月曜日・不定休</strong><span>最寄り</span><strong>日本橋 / 長堀橋<br/>各駅より徒歩4分</strong></aside></section>
-      <section className="story" id="story"><div className="vertical">五味・五色・五感・五法</div><div><p className="sectionLabel">01　SANAI’S CUISINE</p><h2>食材の旬と、<br/>大阪の食文化を会席に。</h2></div><div className="storyText"><p>旬鮮和楽 さな井では、日本料理一筋40年以上の店主・長内敬之が、地産地消の精神で近畿圏の旬を見極め、会席スタイルの料理に仕立てます。</p><p>献立には暦や祭事を取り入れ、食材の「走り・盛り・名残」を大切に。五味・五色・五感・五法を軸に、季節の器とともに一皿ずつ表現しています。</p><div className="chips"><span>旬の近畿食材</span><span>日本料理</span><span>会席</span><span>季節の器</span></div></div></section><figure className="refreshPhotoBand"><img src="/images/refresh-detail.jpg" alt="旬鮮和楽さな井の提供写真" width="1566" height="1044" loading="lazy" /><figcaption>旬鮮和楽さな井</figcaption></figure>
+      <section className="hero refreshHero"><img className="refreshHeroPhoto" src="/images/refresh-hero.jpg" alt="旬鮮和楽さな井の店舗写真" width="1566" height="1044" fetchPriority="high" /><div className="heroMark" aria-hidden="true">旬</div><div className="heroCopy"><p className="kicker">JAPANESE CUISINE · HIGASHI-SHINSAIBASHI</p><h1 className="google-store-title">{"旬鮮和楽 さな井｜難波・心斎橋の和食・割烹"}</h1><p className="roman">SHUNSENWARAKU SANAI</p><div className="heroLine"/><h2>旬にして鮮なり。<br/>和みありて、楽生まれ。</h2><p>大阪・東心斎橋。近畿圏の旬の食材と、四季の文化を映す会席料理を味わう日本料理・割烹です。</p><div className="actions"><External className="button gold" href={links.reserve}>WEB予約</External><a className="button outline" href="tel:0662140371">06-6214-0371</a></div></div><aside className="heroInfo"><span>営業時間</span><strong>18:00–22:00</strong><span>定休日</span><strong>月曜日・不定休</strong><span>最寄り</span><strong>日本橋 / 長堀橋<br/>各駅より徒歩4分</strong></aside></section>
+      <section className="story" id="story"><div className="vertical">五味・五色・五感・五法</div><div><p className="sectionLabel">01　SANAI’S CUISINE</p><h2>食材の旬と、<br/>大阪の食文化を会席に。</h2></div><div className="storyText"><p>旬鮮和楽 さな井では、日本料理一筋40年以上の店主・長内敬之が、地産地消の精神で近畿圏の旬を見極め、会席スタイルの料理に仕立てます。</p><p>献立には暦や祭事を取り入れ、食材の「走り・盛り・名残」を大切に。五味・五色・五感・五法を軸に、季節の器とともに一皿ずつ表現しています。</p><div className="chips"><span>旬の近畿食材</span><span>日本料理</span><span>会席</span><span>季節の器</span></div></div></section><figure className="refreshPhotoBand"><img src="/images/refresh-detail.jpg" alt="旬鮮和楽さな井の提供写真" width="1566" height="1044" loading="lazy" /><figcaption>{"旬鮮和楽 さな井｜難波・心斎橋の和食・割烹"}</figcaption></figure>
       <section className="course" id="course"><div className="courseIntro"><p className="sectionLabel">02　OMAKASE KAISeki</p><h2>季節の色合いで彩る、<br/>おまかせ会席。</h2><p>月ごとの食材、暦や催事を取り入れて組み立てる全10品ほどの会席。お出汁の旨みと食材の出会いを大切にした献立です。</p></div><div className="courseCards"><article><span>STANDARD</span><h3>おまかせ会席</h3><strong>15,400円</strong><p>前菜、温、涼、旬、お造り、お椀、焼肴、炊き合わせ、ご飯もの、水物など。</p><small>2名様より／前日までの要予約<br/>別途サービス料10%</small></article><article><span>WAGYU</span><h3>和牛がメインのコース</h3><strong>19,800円</strong><p>ステーキ、ビフカツ、みぞれ煮など、ご要望に応じて和牛を用いた主菜を相談できます。</p><small>内容は予約時に店舗へご相談ください。</small></article><article><span>DRINK</span><h3>日本酒・焼酎・ワイン</h3><p>季節の日本酒を中心に、焼酎やワインも用意。料理との組み合わせを楽しめます。</p><small>日本酒 90ml 650円～<br/>焼酎 700円～／ワイン 1,200円～</small></article></div><p className="note">表示価格は税込。料理や価格は仕入れ等により変わる場合があります。最新内容は公式サイト・予約ページでご確認ください。</p><External className="textLink" href={links.reserve}>空席と最新コースを確認する</External></section>
       <section className="space"><div><p className="sectionLabel">03　SPACE</p><h2>料理人の所作まで<br/>愉しむ、和の空間。</h2></div><div className="spaceGrid"><article><i>一</i><h3>カウンター</h3><p>松の木の一枚板であつらえた5席。調理の様子を間近に感じられる席です。</p></article><article><i>二</i><h3>掘りごたつ</h3><p>琉球畳を使ったお座敷に8席。自然素材の温もりを感じる数奇屋造りの空間です。</p></article></div></section>
       <section className="info" id="info"><p className="sectionLabel">04　RESTAURANT INFORMATION</p><h2>店舗基本情報</h2><dl>{facts.map(([k,v]) => <div key={k}><dt>{k}</dt><dd>{k === '電話番号' ? <a href="tel:0662140371">{v}</a> : v}</dd></div>)}</dl><div className="sourceLinks"><External href={links.official}>公式サイト</External><External href={links.reserve}>公式WEB予約</External><External href={links.instagram}>Instagram</External><External href={links.facebook}>Facebook</External><External href={links.tabelog}>食べログ</External><External href={links.gurunavi}>ぐるなび</External></div></section>
@@ -87,6 +87,6 @@ export default function Home() {
       <section className="keywords"><p className="sectionLabel">SEARCH GUIDE</p><h2>店舗・料理・周辺エリアの検索案内</h2><p>店名、東心斎橋・日本橋・長堀橋・なんば周辺、会席料理、予約など、旬鮮和楽 さな井を探す際に関連する語句です。</p><details><summary>日本語の関連語（{jpKeywords.length}語）</summary><p>{jpKeywords.join(' ／ ')}</p></details><details><summary>English search terms ({enKeywords.length} terms)</summary><p lang="en">{enKeywords.join(' · ')}</p></details></section>
       <section className="closing"><p>RESERVATION</p><h2>今宵の旬を、<br/>一皿ずつ。</h2><div className="actions"><External className="button gold" href={links.reserve}>WEB予約</External><a className="button outline light" href="tel:0662140371">06-6214-0371</a></div></section>
     </main>
-    <footer><a className="logo" href="#top"><span>旬鮮和楽</span>さな井</a><p>〒542-0083 大阪府大阪市中央区東心斎橋2-2-11 日宝セブンセンタービル1F<br/><a href="tel:0662140371">06-6214-0371</a></p><p>Shunsenwaraku Sanai<br/>Higashi-Shinsaibashi, Osaka</p></footer>
+    <footer><a className="logo google-store-brand" href="#top">{"旬鮮和楽 さな井｜難波・心斎橋の和食・割烹"}</a><p>〒542-0083 大阪府大阪市中央区東心斎橋2-2-11 日宝セブンセンタービル1F<br/><a href="tel:0662140371">06-6214-0371</a></p><p>Shunsenwaraku Sanai<br/>Higashi-Shinsaibashi, Osaka</p></footer>
   </>;
 }
